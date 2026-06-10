@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Mamadou Moustapha Niang</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <!-- Custom Google font-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="styles.css" rel="stylesheet" />
+    </head>
+    <body class="d-flex flex-column h-100 bg-light">
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+                <div class="container px-5">
+                    <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Mamadou Moustapha Niang</span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                            
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- Page Content-->
+            <div class="container px-5 my-5">
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Resume</span></h1>
+                </div>
+                <div class="row gx-5 justify-content-center">
+                    <div class="col-lg-11 col-xl-9 col-xxl-8">
+                        <!-- Experience Section-->
+                        <section>
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h2 class="text-primary fw-bolder mb-0">Experience</h2>
+                                <!-- Download resume button-->
+                                <!-- Note: Set the link href target to a PDF file within your project-->
+                                <a class="btn btn-primary px-4 py-3" href="CV.pdf">
+                                    <div class="d-inline-block bi bi-download me-2"></div>
+                                    curriculum vitae 
+                                </a>
+                            </div>
+                            <!-- Experience Card 1-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <div class="row align-items-center gx-5">
+                                        <!-- Colonne de gauche avec les infos projet -->
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <div class="bg-light p-4 rounded-4">
+                                                <div class="text-primary fw-bolder mb-2">Été 2025</div>
+                                                <div class="small fw-bolder">Capteur de distance à ultrasons</div>
+                                                <div class="small text-muted">projet personnel</div>
+                                                <div class="small text-muted">Limoges</div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Colonne du milieu avec la description -->
+                                        <div class="col-lg-4">
+                                            <div>Mise en œuvre d'un capteur à ultrasons HC-SR04 avec Arduino pour
+                                                mesurer des distances de 2 cm à 4 m.
+                                                Implémentation d'un filtre moyenneur pour stabiliser la mesure en
+                                                temps réel.
+                                                Affichage des distances sur écran LCD et transmission série vers un PC.
+                                                Comparaison des performances avec un télémètre laser professionnel
+                                                (analyse des écarts et précision).
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Colonne de droite avec la vidéo -->
+                                        <div class="col-lg-4">
+                                            <div class="video-container rounded-3 overflow-hidden shadow-sm">
+                                                <video class="w-100" controls style="max-height: 250px; object-fit: cover;">
+                                                    <source src="Video Project.mp4" type="video/mp4">
+                                                    <source src="votre-video.webm" type="video/webm">
+                                                    Votre navigateur ne supporte pas la lecture vidéo.
+                                                </video>
+                                            </div>
+                                            <div class="text-center mt-2">
+                                                <small class="text-muted">📹 Démonstration du capteur en action</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- CSS supplémentaire pour la vidéo responsive -->
+                            <style>
+                                .video-container {
+                                    background: #000;
+                                    position: relative;
+                                }
+                                
+                                .video-container video {
+                                    width: 100%;
+                                    height: auto;
+                                    display: block;
+                                    cursor: pointer;
+                                }
+                                
+                                /* Style des contrôles vidéo */
+                                video::-webkit-media-controls {
+                                    background-color: rgba(0,0,0,0.6);
+                                }
+                                
+                                /* Animation au survol */
+                                .video-container:hover {
+                                    transform: scale(1.02);
+                                    transition: transform 0.3s ease;
+                                    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+                                }
+                                
+                                /* Version responsive pour mobile */
+                                @media (max-width: 768px) {
+                                    .card-body {
+                                        padding: 1.5rem !important;
+                                    }
+                                    
+                                    .video-container video {
+                                        max-height: 200px;
+                                    }
+                                }
+                            </style>
+                            <!-- Experience Card 2-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <div class="row align-items-center gx-5">
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <div class="bg-light p-4 rounded-4">
+                                                <div class="text-primary fw-bolder mb-2">Été 2025</div>
+                                                <div class="small fw-bolder">mesure de température </div>
+                                                <div class="small text-muted">projet personnel</div>
+                                                <div class="small text-muted">Limoges</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-8"><div>Conception d'une chaîne de mesure complète utilisant un
+                                            capteur de température (LM35 / DS18B20) et une carte
+                                            Arduino Uno.
+                                            Développement d'un script Arduino pour l'acquisition,
+                                            l'affichage sur écran LCD et l'enregistrement des données
+                                            sur carte SD.
+                                            Traitement et visualisation des données sous Python
+                                            (courbes d'évolution temporelle).
+                                            Mise en évidence des phénomènes d'inertie thermique et
+                                            d'étalonnage du capteur.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Education Section-->
+                        <section>
+                            <h2 class="text-secondary fw-bolder mb-4">Formation</h2>
+                            <!-- Education Card 1-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <div class="row align-items-center gx-5">
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <div class="bg-light p-4 rounded-4">
+                                                <div class="text-secondary fw-bolder mb-2">2023 – 2024</div>
+                                                <div class="mb-2">
+                                                    <div class="small fw-bolder">Licence Informatique</div>
+                                                    <div class="small text-muted">Université de Bretagne Occidentale</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-8">
+                                            <!-- TEXTE DE LA FORMATION -->
+                                            <div class="mb-4">
+                                                Formation pluridisciplinaire alliant physique fondamentale et instrumentation expérimentale. Acquisition de compétences en électronique, traitement du signal et programmation embarquée. Projets pratiques en laboratoire sur la mesure et l'acquisition de données.
+                                            </div>
+                                            
+                                            <!-- ALBUM PHOTO -->
+                                            <div class="photo-album">
+                                                <div class="photo-grid" id="photoGrid">
+                                                    <!-- Les photos seront affichées ici -->
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <style>
+                                .photo-grid {
+                                    display: grid;
+                                    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+                                    gap: 12px;
+                                }
+                                
+                                .photo-item {
+                                    cursor: pointer;
+                                    border-radius: 12px;
+                                    overflow: hidden;
+                                    aspect-ratio: 1 / 1;
+                                    background: #f0f0f0;
+                                    transition: transform 0.2s ease;
+                                }
+                                
+                                .photo-item img {
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: cover;
+                                }
+                                
+                                .photo-item:hover {
+                                    transform: scale(1.02);
+                                }
+                                
+                                /* Modal pour agrandir les photos */
+                                .photo-modal {
+                                    display: none;
+                                    position: fixed;
+                                    top: 0;
+                                    left: 0;
+                                    width: 100%;
+                                    height: 100%;
+                                    background: rgba(0,0,0,0.9);
+                                    z-index: 9999;
+                                    cursor: pointer;
+                                    align-items: center;
+                                    justify-content: center;
+                                }
+                                
+                                .photo-modal img {
+                                    max-width: 90%;
+                                    max-height: 90%;
+                                    border-radius: 8px;
+                                }
+                                
+                                .close-modal {
+                                    position: absolute;
+                                    top: 20px;
+                                    right: 30px;
+                                    color: white;
+                                    font-size: 40px;
+                                    cursor: pointer;
+                                    font-family: Arial, sans-serif;
+                                }
+                                
+                                .close-modal:hover {
+                                    color: #ccc;
+                                }
+                            </style>
+                            
+                            <script>
+                                // 📸 REMPLACEZ CES PHOTOS PAR LES VÔTRES
+                                let photos = [
+                                    { src: "6.JPG", caption: "Campus universitair" },
+                                    { src: "5.JPG", caption: "" },
+                                    { src: "4.JPG", caption: "" },
+                                    { src: "3.JPG", caption: "" },
+                                    { src: "2.JPG", caption: "" },
+                                    
+                                ];
+                                
+                                function afficherPhotos() {
+                                    const grid = document.getElementById('photoGrid');
+                                    if (!grid) return;
+                                    
+                                    grid.innerHTML = '';
+                                    
+                                    photos.forEach((photo, index) => {
+                                        const div = document.createElement('div');
+                                        div.className = 'photo-item';
+                                        div.innerHTML = `<img src="${photo.src}" alt="${photo.caption}">`;
+                                        div.onclick = () => ouvrirPhoto(photo.src, photo.caption);
+                                        grid.appendChild(div);
+                                    });
+                                }
+                                
+                                function ouvrirPhoto(src, caption) {
+                                    // Supprimer un modal existant
+                                    const existingModal = document.querySelector('.photo-modal');
+                                    if (existingModal) existingModal.remove();
+                                    
+                                    const modal = document.createElement('div');
+                                    modal.className = 'photo-modal';
+                                    modal.style.display = 'flex';
+                                    modal.innerHTML = `
+                                        <div class="close-modal">✕</div>
+                                        <img src="${src}" alt="${caption}">
+                                        <div style="position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: white; background: rgba(0,0,0,0.6); padding: 8px; margin: 0 auto; width: fit-content; border-radius: 20px;">${caption}</div>
+                                    `;
+                                    modal.onclick = (e) => {
+                                        if (e.target === modal || e.target.classList.contains('close-modal')) {
+                                            modal.remove();
+                                        }
+                                    };
+                                    document.body.appendChild(modal);
+                                }
+                                
+                                // Afficher les photos au chargement
+                                afficherPhotos();
+                            </script>
+                            <!-- Education Card 2-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <div class="row align-items-center gx-5">
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <div class="bg-light p-4 rounded-4">
+                                                <div class="text-secondary fw-bolder mb-2">2023 - 2024</div>
+                                                <div class="mb-2">
+                                                    <div class="small fw-bolder">Licence Informatique</div>
+                                                    <div class="small text-muted"> Université de Bretagne Occidentale</div>
+                                                </div>
+                                                
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-8"><div>Formation aux concepts fondamentaux de l'informatique appliquée : algorithmique, programmation embarquée, traitement de données et développement web. Ces compétences ont été mises à profit dans des projets d'instrumentation, notamment pour l'interface utilisateur et l'analyse des données issues de capteurs.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                         <!-- Education Card 3-->
+                         <div class="card shadow border-0 rounded-4 mb-5">
+                            <div class="card-body p-5">
+                                <div class="row align-items-center gx-5">
+                                    <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                        <div class="bg-light p-4 rounded-4">
+                                            <div class="text-secondary fw-bolder mb-2">2022 - 2023</div>
+                                            <div class="mb-2">
+                                                <div class="small fw-bolder">Licence 1 Mathématiques, Physique et Informatique (MPI)</div>
+                                                <div class="small text-muted"> Université de Bretagne Occidentale</div>
+                                            </div>
+                                            <div class="fst-italic">
+                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-8"><div>Année de formation pluridisciplinaire couvrant les trois domaines fondamentaux : mathématiques (analyse, algèbre linéaire), physique (mécanique, électricité, optique) et informatique (algorithmique, programmation Python, introduction aux bases de données). Cette première année ma  permi d'acquérir une base solide avant une spécialisation progressive.</div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                     <!-- Education Card 4-->
+                     <div class="card shadow border-0 rounded-4 mb-5">
+                        <div class="card-body p-5">
+                            <div class="row align-items-center gx-5">
+                                <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                    <div class="bg-light p-4 rounded-4">
+                                        <div class="text-secondary fw-bolder mb-2">2021 - 2022</div>
+                                        <div class="mb-2">
+                                            <div class="small fw-bolder">Licence 1 Mathématiques, Physique et Informatique (MPI)</div>
+                                            <div class="small text-muted"> Université Cheikh Anta diop de Dakar (UCAD)</div>
+                                        </div>
+                                        <div class="fst-italic">
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-8"><div>Ma première année à l'Université Cheikh Anta Diop de Dakar ma permis d'acquérir une base scientifique pluridisciplinaire solide. Les compétences développées surtout en  mathématiques et  phyque  m'ont facilité la transition vers le système universitaire français et la poursuite des études en Licence à l'Université de Bretagne Occidentale.</div></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                  <!-- Education Card 5-->
+                  <div class="card shadow border-0 rounded-4 mb-5">
+                    <div class="card-body p-5">
+                        <div class="row align-items-center gx-5">
+                            <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                <div class="bg-light p-4 rounded-4">
+                                    <div class="text-secondary fw-bolder mb-2">2020</div>
+                                    <div class="mb-2">
+                                        <div class="small fw-bolder">Baccalauréat Scientifique</div>
+                                        <div class="small text-muted"> Lycee Plan Jaxaaye (Dakar-Sénégal)</div>
+                                    </div>
+                                    <div class="fst-italic">
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+                        <!-- Divider-->
+                        <div class="pb-5"></div>
+                        <!-- Skills Section-->
+                        <section>
+                            <!-- Skillset Card-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <!-- Professional skills list-->
+                                    <div class="mb-5">
+                                        <div class="d-flex align-items-center mb-4">
+                                            <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-tools"></i></div>
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Compétences professionnelles</span></h3>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Électronique analogique et
+                                                numérique
+                                               </div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">traitement du signal</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">ADS</div></div>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">VSA</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Suite logicielle Adobe</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Arduino</div></div>
+                                        </div>
+                                    </div>
+                                    <!-- Languages list-->
+                                    <div class="mb-0">
+                                        <div class="d-flex align-items-center mb-4">
+                                            <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-code-slash"></i></div>
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Languages de Programmation</span></h3>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">HTML</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">CSS</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">JavaScript</div></div>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Python</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">C</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">C#</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">c++</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">OCAML</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">SQL</div></div>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer-->
+        <footer class="bg-white py-4 mt-auto">
+            <div class="container px-5">
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <div class="col-auto"><div class="small m-0">Copyright &copy; Your Website 2023</div></div>
+                    <div class="col-auto">
+                        <a class="small" href="#!">Privacy</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="#!">Terms</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="#!">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="scripts.js"></script>
+    </body>
+</html>
