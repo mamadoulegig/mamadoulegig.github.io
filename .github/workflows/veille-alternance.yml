@@ -1,0 +1,28 @@
+name: Veille alternance
+on:
+  schedule:
+    - cron: "17 */5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: veille
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: vues.json
+          key: vues-${{ github.run_id }}
+          restore-keys: vues-
+      - run: python3 .github/scripts/veille.py
+        env:
+          FT_CLIENT_ID: ${{ secrets.FT_CLIENT_ID }}
+          FT_CLIENT_SECRET: ${{ secrets.FT_CLIENT_SECRET }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('vues.json') != ''
+        with:
+          path: vues.json
+          key: vues-${{ github.run_id }}-${{ github.run_attempt }}
