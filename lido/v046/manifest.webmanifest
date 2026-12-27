@@ -1,0 +1,24 @@
+{
+  "name": "Lido Prime",
+  "short_name": "Lido Prime",
+  "description": "Joue à Lido Prime de 2 à 6 joueurs, en ligne, sur le même appareil ou contre des robots.",
+  "id": "/lido/",
+  "start_url": "/lido/",
+  "scope": "/lido/",
+  "lang": "fr",
+  "display": "standalone",
+  "theme_color": "#071e26",
+  "background_color": "#071e26",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
