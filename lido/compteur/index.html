@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071e26">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self'; connect-src https://lido-prime-parties.hillyimage256.chatgpt.site; base-uri 'none'; form-action 'none'">
+<title>Lido Prime · Joueurs en direct</title>
+<link rel="icon" href="../v045/icon-192.png">
+<link rel="apple-touch-icon" href="../v045/icon-180.png">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#071e26;color:#fffdf6;--mint:#82e3bf;--gold:#ffda82;--dim:#b3cdd2}
+body{margin:0;min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 50% 0%,#10434a88,transparent 70%)}
+main{width:min(100%,460px);margin:auto;padding:max(20px,env(safe-area-inset-top)) 19px max(24px,env(safe-area-inset-bottom))}
+header,dt,footer,button,#state{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{margin-bottom:20px}
+img{display:block;width:113px}
+#state{gap:7px;color:var(--gold);font-size:.84rem;font-weight:650}
+#state::before{content:"";background:currentColor;width:8px;height:8px;border-radius:50%}
+#state[data-live]{color:var(--mint)}
+article{border:1px solid #2e545d;border-radius:26px;background:#10323d;overflow:hidden}
+.hero{padding:26px 8px 24px;text-align:center;background:#123d47;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#45747b 0 3px,transparent 3.5px) 50% 50% / 24px 24px;-webkit-mask-image:linear-gradient(90deg,#0007,transparent 27%,transparent 73%,#0007);mask-image:linear-gradient(90deg,#0007,transparent 27%,transparent 73%,#0007);z-index:-1}
+h1{font-size:1.16rem;margin:0;font-weight:610}
+#total{display:block;font-weight:750;color:var(--gold);font-size:clamp(4rem,22vw,6.1rem);letter-spacing:-.04em;line-height:1.12;margin-top:3px;overflow-wrap:anywhere}
+dl{margin:0 20px}
+dl>div{display:grid;grid-template-columns:1fr auto;align-items:center;padding:16px 0;gap:12px;border-bottom:1px solid #28505a}
+dt{gap:12px;font-weight:530}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+dt svg{color:var(--mint)}
+div:nth-child(2) dt svg{color:#8ac2ff}
+div:nth-child(3) dt svg{color:#d6b7ff}
+dd{margin:0;font-size:1.28rem;font-weight:690}
+dd,#total,footer{font-variant-numeric:tabular-nums}
+footer{padding:8px 12px 8px 20px;color:var(--dim);font-size:.84rem;gap:6px;min-height:60px}
+button{color:var(--mint);background:transparent;font:inherit;min-height:44px;min-width:44px;padding:0 8px;cursor:pointer;justify-content:center;gap:10px;border:none;border-radius:14px;touch-action:manipulation}
+button:active{opacity:.79}
+button:disabled{opacity:.4}
+#save{width:100%;margin-top:18px;background:var(--gold);color:#08242d;font-weight:700;min-height:52px}
+p{margin:16px 4px 0;line-height:1.5;color:var(--dim);font-size:.89rem}
+#hint{color:var(--mint);text-align:center}
+[hidden],#hint:empty{display:none}
+@media(min-height:850px){main{padding-top:7vh}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="../v045/logo.png" alt="Lido Prime"><span id="state">Connexion…</span></header>
+<article>
+<div class="hero"><h1>Joueurs en partie</h1><strong id="total" aria-live="polite">—</strong></div>
+<dl>
+<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.8 5-5.8 14 0 19 5.8-5 5.8-14 0-19Z"/></svg>En ligne</dt><dd id="online">—</dd></div>
+<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 5.5 0 0 1 14 0v1M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v1"/></svg>Même écran</dt><dd id="shared">—</dd></div>
+<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3h-2M2 12v3m20-3v3M9 12v1m6-1v1m-5 3.5h4"/></svg>Contre des robots</dt><dd id="solo">—</dd></div>
+</dl>
+<footer><span id="time" role="status">Mise à jour toutes les 10 s</span><button id="refresh" aria-label="Actualiser" title="Actualiser"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v6h-6M4 19v-6h6M5 8a8 8 0 0 1 15 3M4 13a8 8 0 0 0 15 3"/></svg></button></footer>
+</article>
+<button id="save" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-3M12 15V2m-5 5 5-5 5 5"/></svg><span>Garder dans Notes</span></button>
+<p id="hint" role="status"></p>
+<p>Le compteur s’actualise toutes les 10 secondes. Il exclut les robots et les salons en attente. Après une déconnexion, un joueur peut rester compté jusqu’à 45 secondes.</p>
+<p>En local, seuls les appareils connectés indiquent le nombre de joueurs choisi en début de partie. Garde ce lien pour toi.</p>
+</main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const state=byId('state'),time=byId('time'),refresh=byId('refresh'),save=byId('save'),hint=byId('hint');
+const key=location.hash.slice(1),fields=['total','online','shared','solo'];
+let busy=false,locked=false,timer;
+function unavailable(message,detail){
+ state.removeAttribute('data-live');
+ for(const field of fields)byId(field).textContent='—';
+ state.textContent=message;
+ time.textContent=detail;
+}
+function lock(){
+ locked=true;save.hidden=refresh.hidden=true;
+ unavailable('Lien incomplet','Ouvre le lien de consultation en entier.');
+}
+async function update(){
+ if(locked||busy||document.hidden)return;
+ busy=refresh.disabled=true;
+ const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
+ try{
+  const result=await fetch('https://lido-prime-parties.hillyimage256.chatgpt.site/live',{
+   method:'POST',headers:{'x-lido-key':key},credentials:'omit',cache:'no-store',
+   redirect:'error',referrerPolicy:'no-referrer',signal:controller.signal});
+  if(result.status===403){lock();return}
+  if(!result.ok)throw Error();
+  const data=await result.json();
+  if(!fields.every(f=>Number.isSafeInteger(data[f])&&data[f]>=0)||!Number.isFinite(data.stamp))throw Error();
+  for(const field of fields)byId(field).textContent=data[field].toLocaleString('fr-FR');
+  state.textContent='En direct';state.setAttribute('data-live','');
+  time.textContent='Mis à jour à '+new Date(data.stamp).toLocaleTimeString('fr-FR');
+  save.hidden=false;
+ }catch{unavailable('Indisponible','Nouvel essai automatique…')}
+ finally{clearTimeout(timeout);busy=refresh.disabled=false;}
+}
+function resume(){
+ clearInterval(timer);
+ if(!document.hidden&&!locked){update();timer=setInterval(update,10000)}
+}
+if(!navigator.share)save.querySelector('span').textContent='Copier le lien pour Notes';
+save.onclick=async()=>{
+ hint.textContent='';
+ if(navigator.share){
+  try{await navigator.share({title:document.title,url:location.href});return}
+  catch(error){if(error.name==='AbortError')return}
+ }
+ try{await navigator.clipboard.writeText(location.href);hint.textContent='Lien copié. Colle-le dans une note.'}
+ catch{hint.textContent='Copie l’adresse complète de cette page dans Notes.'}
+};
+refresh.onclick=update;
+window.addEventListener('hashchange',()=>location.reload());
+window.addEventListener('online',update);
+window.addEventListener('pageshow',event=>{if(event.persisted)resume()});
+document.addEventListener('visibilitychange',resume);
+if(/^[a-f0-9]{64}$/.test(key))resume();else lock();
+</script>
+</body>
+</html>
